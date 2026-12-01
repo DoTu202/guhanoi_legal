@@ -2,10 +2,11 @@
 
 **Trang giới thiệu & demo:** https://dotu202.github.io/guhanoi_legal/
 **Chính sách quyền riêng tư:** https://dotu202.github.io/guhanoi_legal/privacy.html
+**Mã nguồn:** https://github.com/DoTu202/gu-hanoi
 
-Gu Hà Nội là ứng dụng di động gợi ý quán cà phê ở Hà Nội theo "gu" cá nhân (khu vực, phong cách, đồ uống, mức giá). Đây là dự án cá nhân do mình tự xây dựng toàn bộ: app, API và cơ sở dữ liệu. Repo này chỉ chứa trang giới thiệu, video demo và chính sách quyền riêng tư; **mã nguồn của ứng dụng để private**, liên hệ nếu bạn muốn xem cùng trong buổi trao đổi.
+Gu Hà Nội là ứng dụng di động gợi ý quán cà phê ở Hà Nội theo "gu" cá nhân (khu vực, phong cách, đồ uống, mức giá). Đây là dự án cá nhân do mình tự xây dựng toàn bộ: app, API và cơ sở dữ liệu. Repo này chứa trang giới thiệu, video demo và chính sách quyền riêng tư; mã nguồn của ứng dụng ở [DoTu202/gu-hanoi](https://github.com/DoTu202/gu-hanoi).
 
-*Gu Hà Nội is a mobile app that recommends Hanoi coffee shops by personal taste. It is a solo, end-to-end project (React Native app, NestJS API, PostgreSQL). This repo only hosts the showcase page, a demo video and the privacy policy; the app source is private.*
+*Gu Hà Nội is a mobile app that recommends Hanoi coffee shops by personal taste. It is a solo, end-to-end project (React Native app, NestJS API, PostgreSQL). This repo hosts the showcase page, a demo video and the privacy policy; the app source is at [DoTu202/gu-hanoi](https://github.com/DoTu202/gu-hanoi).*
 
 ![Trang chủ](assets/home.jpg)
 
